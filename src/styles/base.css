@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #0a0a0d;
+  --panel: #12131a;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #f5f7fb;
+  --muted: #a0a6b7;
+  --accent: #d4ff00;
+  --accent-2: #ff5e36;
+  --danger: #ff4d67;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  --radius: 28px;
+  --max-width: 1180px;
+  --display: 'Bebas Neue', sans-serif;
+  --body: 'Rajdhani', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body);
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(212, 255, 0, 0.08), transparent 22%),
+    linear-gradient(135deg, #050507 0%, #0e1016 60%, #09090c 100%);
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(calc(100% - 32px), var(--max-width));
+  margin: 0 auto;
+}
+
+.site-header,
+.site-footer,
+.hero-panel,
+.metrics-row,
+.section-block,
+.campaign-banner,
+.product-visual,
+.product-detail-copy,
+.cart-list {
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  box-shadow: var(--shadow);
+}
+
+.brand,
+.main-nav,
+.hero-actions,
+.product-row,
+.filter-row,
+.selector-row,
+.detail-actions,
+.summary-row,
+.footer-grid {
+  display: flex;
+  align-items: center;
+}
+
+.brand-copy strong,
+.nav-link,
+.cart-badge,
+.eyebrow,
+.product-category,
+.product-badge,
+.filter-chip,
+.selector-button,
+.text-button {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.brand-copy small,
+.section-body,
+.product-copy p,
+.detail-description,
+.status-note,
+.cart-item-copy p,
+.footer-grid p {
+  color: var(--muted);
+}
+
+.nav-link,
+.cart-badge,
+.primary-button,
+.secondary-button,
+.filter-chip,
+.selector-button,
+.text-button {
+  transition: 180ms ease;
+}
+
+main,
+.page-stack,
+.product-grid,
+.testimonial-stack,
+.related-row {
+  display: grid;
+}
+
+main,
+.page-stack {
+  gap: 22px;
+}
+
+.hero-panel,
+.section-block,
+.campaign-banner,
+.site-footer,
+.product-detail {
+  border-radius: var(--radius);
+}
+
+.hero-panel,
+.product-detail,
+.cart-layout,
+.dual-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.eyebrow,
+.product-category,
+.product-badge {
+  margin: 0 0 12px;
+  font-size: 0.82rem;
+  color: var(--accent);
+}
+
+h1,
+h2,
+.product-name,
+.summary-card strong,
+.cart-item-copy strong,
+.cart-price {
+  margin: 0;
+  color: var(--text);
+}
+
+h1,
+h2,
+.product-name {
+  font-family: var(--display);
+  line-height: 0.95;
+  letter-spacing: 0.03em;
+}
+
+h1 {
+  font-size: clamp(3.6rem, 7vw, 6.8rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.hero-body,
+.detail-description,
+.section-body {
+  max-width: 56ch;
+  font-size: 1.15rem;
+}
+
+.primary-button,
+.secondary-button,
+.filter-chip,
+.selector-button,
+.text-button {
+  border: 0;
+  cursor: pointer;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, var(--accent), #8cb200);
+  color: #050507;
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.filter-chip:hover,
+.selector-button:hover,
+.text-button:hover {
+  transform: translateY(-2px);
+}
+
+.secondary-button {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
